@@ -1,0 +1,36 @@
+// 🎨 1. Palette de Couleurs
+$primary-color: #3498db;    // Un bleu pro
+$secondary-color: #2ecc71;  // Un vert pour les succès
+$error-color: #e74c3c;      // Un rouge pour les erreurs
+$warning-color: #f1c40f;    // Un jaune pour les alertes
+
+// 🌑 2. Couleurs Neutres (Gris)
+$white: #ffffff;
+$black: #2c3e50;
+$gray-light: #f4f7f6;
+$gray-medium: #bdc3c7;
+$gray-dark: #7f8c8d;
+
+// 📏 3. Espacement (Spacing System)
+// On utilise souvent des multiples de 4 ou 8
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+
+// 🖋️ 4. Typographie
+$font-main: 'Inter', sans-serif; // Assure-toi de l'importer ou d'utiliser Arial
+$font-size-base: 16px;
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-bold: 700;
+
+// 📱 5. Breakpoints (Pour le Responsive)
+$tablet: 768px;
+$desktop: 1024px;
+
+// ✨ 6. Divers
+$border-radius: 8px;
+$box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+$transition-speed: 0.3s ease;
